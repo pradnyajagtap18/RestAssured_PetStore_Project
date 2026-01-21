@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-21T14:57:18 IST" name="Default suite" finished-at="2026-01-21T14:57:26 IST" duration-ms="7304">
+    <groups>
+    </groups>
+    <test started-at="2026-01-21T14:57:18 IST" name="Default test" finished-at="2026-01-21T14:57:26 IST" duration-ms="7304">
+      <class name="api.test.UserDataGenerator">
+        <test-method is-config="true" signature="setUpData()[pri:0, instance:api.test.UserDataGenerator@3a7442c7]" started-at="2026-01-21T14:57:19 IST" name="setUpData" finished-at="2026-01-21T14:57:19 IST" duration-ms="909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpData -->
+        <test-method signature="testPostUser()[pri:1, instance:api.test.UserDataGenerator@3a7442c7]" started-at="2026-01-21T14:57:20 IST" name="testPostUser" finished-at="2026-01-21T14:57:26 IST" duration-ms="6210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+      </class> <!-- api.test.UserDataGenerator -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
